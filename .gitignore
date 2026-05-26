@@ -1,40 +1,6 @@
 ```
-# Java/Maven build artifacts
-target/
-*.class
-*.jar
-*.war
-*.ear
-
-# IDE specific files
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# Maven
-.mvn/
-mvnw
-mvnw.cmd
-
-# Gradle
 .gradle/
 build/
-
-# Log files
 *.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Temporary files
 *.tmp
-*.temp
-*~
 ```
